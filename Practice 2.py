@@ -24,3 +24,12 @@
 # raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
 # clean_sal=list(map(lambda x: int(x), raw_salaries))
 # print(clean_sal)
+
+# transfers = [50, 1500, 3200, 15, 25000, 400, 31000]
+# suspicious_transfers = list(filter(lambda t: t < 100 or t>20000, transfers))
+# print(suspicious_transfers)
+
+
+clients = ["Олександр", "Яна", "Костянтин", "Іван", "Марія"]
+sort_clients =list(sorted(clients, key=lambda c : -len(c)))
+print(sort_clients)
