@@ -21,6 +21,6 @@
 # print(calculate_discount(1000))
 # print(calculate_vip(1000))
 
-raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
-clean_sal=list(map(lambda x: int(x), raw_salaries))
-print(clean_sal)
+# raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
+# clean_sal=list(map(lambda x: int(x), raw_salaries))
+# print(clean_sal)
